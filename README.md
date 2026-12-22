@@ -2,8 +2,6 @@
 
 ## 👋 Hi
 
-
-
 ### 🌟 Welcome!!
 ![](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&background=00000000&center=true&vCenter=true&width=600&height=40&lines=Hello+World!;Welcome+to+my+GitHub!;Coding+everyday~)
 
